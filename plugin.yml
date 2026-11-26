@@ -1,0 +1,11 @@
+name: ProGamerCombat
+version: 1.0.0
+main: com.progamermc.combat.CombatPlugin
+api-version: '1.21'
+description: Combat tag with an action bar timer
+commands:
+  combat: {description: Combat tag info and admin tools, usage: "/combat [untag <player> | reload]", permission: combat.use}
+permissions:
+  combat.use: {default: true}
+  combat.admin: {default: op}
+  combat.bypass: {default: false}

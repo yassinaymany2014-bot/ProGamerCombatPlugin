@@ -1,0 +1,16 @@
+# ProGamerCombat - messages use MiniMessage: https://docs.advntr.dev/minimessage/format.html
+enabled: true
+duration: 15                 # combat time in seconds (resets on every PvP hit)
+kill-on-logout: true         # players who log out during combat are killed
+disable-elytra: true
+bar-length: 40
+bar-char: "|"
+bar-remaining-color: "red"
+bar-elapsed-color: "green"
+actionbar: "<bar> <dark_gray>- <red><time>s"
+blocked-commands: [spawn, home, homes, warp, tpa, tpahere, tpaccept, back, hub, lobby, rtp, tp, mvtp]
+messages:
+  tagged: "<red>You are in combat! <gray>Don't log out."
+  ended: "<green>You are no longer in combat."
+  logout: "<red><player> <gray>logged out during combat and was killed!"
+  blocked: "<red>You can't use this command while in combat!"
